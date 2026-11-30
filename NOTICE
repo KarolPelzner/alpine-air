@@ -1,0 +1,32 @@
+Alpine Air - hardware design files and firmware
+Copyright (c) 2026 Karol Pelzner, Alpine Systems
+
+The hardware source in hardware/ describes Open Hardware and is licensed
+under the CERN-OHL-S v2 (SPDX identifier: CERN-OHL-S-2.0).
+
+You may redistribute and modify this source and make products using it
+under the terms of the CERN-OHL-S v2. A copy of the licence is in
+LICENSES/CERN-OHL-S-2.0.txt.
+
+This source is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY,
+INCLUDING OF MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A
+PARTICULAR PURPOSE. Please see the CERN-OHL-S v2 for applicable
+conditions.
+
+Source location: https://alpinesystems.ch
+
+As provided for in section 4 of the CERN-OHL-S v2: any product made
+from this source must visibly and securely display the source location
+above. Put it on the PCB silkscreen where practicable; otherwise on the
+enclosure, the packaging or the documentation supplied with the product.
+
+Documentation (README.md files, images) is licensed under CC BY-SA 4.0
+(LICENSES/CC-BY-SA-4.0.txt).
+
+The firmware in firmware/ is free software, licensed under the GNU
+General Public License, version 3 or (at your option) any later version
+(LICENSES/GPL-3.0-or-later.txt). It comes WITHOUT ANY WARRANTY.
+
+The name "Alpine Systems" and its logo are not covered by these
+licences. Do not use them in a way that suggests your product is made
+or endorsed by the author.
