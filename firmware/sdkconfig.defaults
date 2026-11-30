@@ -1,0 +1,28 @@
+# Alpine Air: ESP32-C6 Super Mini (4 MB flash), Zigbee router
+CONFIG_IDF_TARGET="esp32c6"
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+
+# Partition table with the two Zigbee storage partitions
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions.csv"
+CONFIG_PARTITION_TABLE_FILENAME="partitions.csv"
+
+# Zigbee: coordinator / router build of the stack (the node is USB powered)
+CONFIG_ZB_ENABLED=y
+CONFIG_ZB_ZCZR=y
+
+# Settings the Zigbee stack needs, as in Espressif's router examples
+CONFIG_MBEDTLS_HARDWARE_AES=n
+CONFIG_MBEDTLS_HARDWARE_MPI=n
+CONFIG_MBEDTLS_HARDWARE_SHA=n
+CONFIG_MBEDTLS_CMAC_C=y
+CONFIG_MBEDTLS_SSL_PROTO_DTLS=y
+CONFIG_MBEDTLS_KEY_EXCHANGE_ECJPAKE=y
+CONFIG_MBEDTLS_ECJPAKE_C=y
+
+# 1 ms tick: the sensor drivers use delays of a few milliseconds
+CONFIG_FREERTOS_HZ=1000
+
+# Log output on UART0 (J6) and on the USB-C of the Super Mini (default for the C6)
+CONFIG_ESP_CONSOLE_UART_DEFAULT=y
+CONFIG_ESP_CONSOLE_SECONDARY_USB_SERIAL_JTAG=y
