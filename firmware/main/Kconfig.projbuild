@@ -1,0 +1,45 @@
+menu "Alpine Air"
+
+    config ALPINE_AIR_REPORT_INTERVAL_S
+        int "Seconds between attribute updates"
+        range 2 300
+        default 10
+        help
+            How often the measured values are written to the Zigbee attributes.
+            What actually goes on air is decided by the reporting configuration
+            the coordinator sets (minimum interval, change threshold).
+
+    config ALPINE_AIR_LED_BRIGHTNESS
+        int "Status LED brightness (0-255)"
+        range 0 255
+        default 24
+
+    config ALPINE_AIR_CO2_ALARM_PPM
+        int "Buzzer alarm above this CO2 level in ppm (0 = off)"
+        range 0 10000
+        default 0
+        help
+            Three beeps when CO2 rises above this level. The alarm re-arms
+            once the level has fallen 200 ppm below it.
+
+    config ALPINE_AIR_MIC_SENSITIVITY_DBFS
+        int "Microphone sensitivity in dBFS at 94 dB SPL"
+        range -60 0
+        default -26
+        help
+            -26 for both the TDK ICS-43434 and the INMP441.
+
+    config ALPINE_AIR_MIC_OFFSET_TENTH_DB
+        int "Sound level correction in 0.1 dB"
+        range -200 200
+        default 0
+        help
+            Added to the sound level, for example to correct for the port in
+            the enclosure after comparing with a calibrated sound level meter.
+
+    config ALPINE_AIR_ZB_MAX_CHILDREN
+        int "Zigbee router: maximum number of child devices"
+        range 0 32
+        default 10
+
+endmenu

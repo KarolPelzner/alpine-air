@@ -1,0 +1,22 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "aweight.c"
+        "i2c_bus.c"
+        "ld2410.c"
+        "ld2410_parser.c"
+        "mic_spl.c"
+        "sensor_math.c"
+        "sensors.c"
+        "ui.c"
+        "zb_device.c"
+    INCLUDE_DIRS "."
+    PRIV_REQUIRES
+        driver
+        esp_driver_gpio
+        esp_driver_i2c
+        esp_driver_i2s
+        esp_driver_ledc
+        esp_driver_uart
+        nvs_flash
+)
