@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "AlpineAir")(type "KiCad")(uri "${KIPRJMOD}/lib/AlpineAir.pretty")(options "")(descr "Project footprints"))
+)

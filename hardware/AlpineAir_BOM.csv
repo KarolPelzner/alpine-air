@@ -1,0 +1,36 @@
+References,Value,Footprint,Qty
+J1,"USB-C receptacle, power only",Connector_USB:USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal,1
+F1,PTC 1.5 A hold,Fuse:Fuse_1206_3216Metric,1
+R1 R2,5.1k,Resistor_SMD:R_0603_1608Metric,2
+D1,SMF5.0A,Diode_SMD:D_SOD-123F,1
+C1 C11 C19,22uF 10V,Capacitor_SMD:C_0603_1608Metric,3
+D4,B5819W,Diode_SMD:D_SOD-123,1
+C2 C5 C6 C13 C22,10uF 10V,Capacitor_SMD:C_0603_1608Metric,5
+FB1,600R@100MHz 1.3A,Inductor_SMD:L_0603_1608Metric,1
+U3,"TLV75733PDBV   3.3 V, 1 A",Package_TO_SOT_SMD:SOT-23-5,1
+C7 C14 C15 C16 C17 C12 C18 C20 C21 C23,100nF,Capacitor_SMD:C_0603_1608Metric,10
+U1,ESP32-C6 Super Mini,AlpineAir:ESP32-C6_SuperMini_2x10_P2.54mm,1
+J6 J3 J4,Header 1x4,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,3
+R12 R13,4.7k,Resistor_SMD:R_0603_1608Metric,2
+U5,SCD41-D-R2 / SCD43-D-R2,Sensor:Sensirion_SCD4x-1EP_10.1x10.1mm_P1.25mm_EP4.8x4.8mm,1
+U6,SHT45-AD1B-R2,Sensor_Humidity:Sensirion_DFN-4_1.5x1.5mm_P0.8mm_SHT4x_NoCentralPad,1
+U7,BMP280,Package_LGA:Bosch_LGA-8_2x2.5mm_P0.65mm_ClockwisePinNumbering,1
+R21 R22 R19 R20,10k,Resistor_SMD:R_0603_1608Metric,4
+FB3 FB2,600R@100MHz,Inductor_SMD:L_0603_1608Metric,2
+J2,JST GH 6-pin (SM06B-GHS-TB),Connector_JST:JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal,1
+J7,JST SH 4-pin,Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,1
+J11,1x4: SCD4x board (TENSTAR),Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,1
+J15,1x5: SHT4x breakout,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical,1
+J12,1x6: GY-BMP280,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,1
+J13 J14,1x4: extra sensor,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,2
+U8,ICS-43434,Sensor_Audio:InvenSense_ICS-43434-6_3.5x2.65mm,1
+R14 R16,100k,Resistor_SMD:R_0603_1608Metric,2
+J8,"2x3: INMP441 module, mounted over U8",AlpineAir:INMP441_Module_2x3_P2.54mm_W7.62mm,1
+J9,Socket 1x5 (2.54 mm) for HLK-LD2410C,Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical,1
+R15,1k,Resistor_SMD:R_0603_1608Metric,1
+D2,WS2812B-2020,LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm,1
+R18,470R,Resistor_SMD:R_0603_1608Metric,1
+Q1,MMBT3904,Package_TO_SOT_SMD:SOT-23,1
+BZ1,passive 5V,Buzzer_Beeper:Buzzer_12x9.5RM7.6,1
+D3,1N4148W,Diode_SMD:D_SOD-123,1
+SW1,6x6 THT,Button_Switch_THT:SW_PUSH_6mm_H13mm,1
