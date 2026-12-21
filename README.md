@@ -49,5 +49,7 @@ The two variants can be mixed position by position, and the firmware is the same
 | Firmware (`firmware/`) | GPL-3.0-or-later |
 | Documentation and images | CC BY-SA 4.0 |
 
+Espressif's Zigbee libraries (`esp-zigbee-lib`, `esp-zboss-lib`) are excluded from these licences. The firmware build downloads them as precompiled binaries, and they keep their own licence terms; see [`LICENSE.md`](LICENSE.md).
+
 Copyright (c) 2026 Karol Pelzner, Alpine Systems. See [`LICENSE.md`](LICENSE.md) and [`NOTICE`](NOTICE).
 The name "Alpine Systems" and its logo are not licensed.
