@@ -118,4 +118,4 @@ The firmware is pinned to the 1.6 line of esp-zigbee-lib. Version 2 of the SDK h
 ## Licence
 
 GPL-3.0-or-later, see `../LICENSES/GPL-3.0-or-later.txt`. Copyright (c) 2026 Karol Pelzner, Alpine Systems.
-The firmware links against Espressif's Zigbee libraries (esp-zigbee-lib, esp-zboss-lib), which come in binary form under their own licence terms.
+The GPL covers the source in this folder only. Espressif's Zigbee libraries (`esp-zigbee-lib`, `esp-zboss-lib`) are excluded: the component manager downloads them as precompiled binaries at build time, they are not part of this repository, and they keep their own licence terms. A built firmware image contains them, so those terms apply to it as well. See `../LICENSE.md`.
