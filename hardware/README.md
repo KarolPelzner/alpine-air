@@ -130,5 +130,5 @@ This placement has not been checked by thermal simulation or measurement.
 - **Super Mini footprint:** 15.24 mm row spacing assumed.
 
 ## Licence
-Hardware: CERN-OHL-S-2.0. Documentation: CC BY-SA 4.0. Firmware (in `../firmware/`): GPL-3.0-or-later. See `../LICENSE.md` and `../NOTICE`.
+Hardware: CERN-OHL-S-2.0. Documentation: CC BY-SA 4.0. Firmware (in `../firmware/`): GPL-3.0-or-later, with Espressif's Zigbee libraries excluded. See `../LICENSE.md` and `../NOTICE`.
 The name "Alpine Systems" and its logo are not licensed.
