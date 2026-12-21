@@ -27,6 +27,12 @@ The firmware in firmware/ is free software, licensed under the GNU
 General Public License, version 3 or (at your option) any later version
 (LICENSES/GPL-3.0-or-later.txt). It comes WITHOUT ANY WARRANTY.
 
+Espressif's Zigbee libraries (esp-zigbee-lib and esp-zboss-lib) are
+excluded from the licences named in this notice. The firmware build
+downloads them as precompiled binaries from Espressif's component
+registry. They are not part of this repository and remain under their
+own licence terms.
+
 The name "Alpine Systems" and its logo are not covered by these
 licences. Do not use them in a way that suggests your product is made
 or endorsed by the author.
