@@ -4,7 +4,7 @@ An open source indoor air quality node: one small box per room that measures CO2
 
 ![Alpine Air board, revision 0.16](https://alpinesystems.ch/assets/alpine-air-board-rev016.jpg)
 
-![Exploded view: vented cover, SEN68, board, back plate](https://alpinesystems.ch/assets/alpine-air-exploded-rev016-en.webp)
+![Exploded view: vented cover, SEN68, board, back plate](https://alpinesystems.ch/assets/alpine-air-exploded-rev016-en.jpg)
 
 Rendered from the KiCad board and the enclosure CAD files in this repository. The SEN68 is drawn as a plain block.
 
