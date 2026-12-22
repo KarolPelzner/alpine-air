@@ -2,7 +2,11 @@
 
 An open source indoor air quality node: one small box per room that measures CO2, particulates, VOC, NOx, formaldehyde, temperature, humidity, pressure, sound level and presence, and reports them over Zigbee.
 
-![Alpine Air board, revision 0.16](hardware/docs/AlpineAir_render_rev0.16.jpg)
+![Alpine Air board, revision 0.16](https://alpinesystems.ch/assets/alpine-air-board-rev016.jpg)
+
+![Exploded view: vented cover, SEN68, board, back plate](https://alpinesystems.ch/assets/alpine-air-exploded-rev016-en.webp)
+
+Rendered from the KiCad board and the enclosure CAD files in this repository. The SEN68 is drawn as a plain block.
 
 Project page: [alpinesystems.ch](https://alpinesystems.ch/projects/alpine-air.html)
 
